@@ -4,39 +4,10 @@ Globally refined analysis of newly transcribed RNA and decay rates using SLAM-se
 
 To use GRAND-SLAM, you must do the following
 
-1. Download and install it (**once in your lifetime**)
+1. Install Gedi (see [here](https://github.com/erhard-lab/gedi/))
 2. Prepare a genome (**once per genome**)
 3. Run it (**once per data set**)
 
-### Download and installation
-
-There is no need to install gedi before you install GRAND-SLAM, it is included in the GRAND-SLAM distribution!
-
-Make sure you have the following packages installed on your system:
-- Java 1.8
-- BASH to run the different GRAND-SLAM programs
-- R to generate plots (including the packages data.table, ggplot2, reshape2 and plyr)
-
-If you only want to run GRAND-SLAM on some BAM file you already prepared, without generating plots, having Java 1.8 installed is sufficient.
-
-GRAND-SLAM is written in Java and is therefore generally platform independent. We recommend a Linux system, where GRAND-SLAM has been extensively tested, and, especially when you intent to analyse several experiments, a cluster environment.
-
-
-Follow these steps to prepare your system for running GRAND-SLAM:
-
-1. Download [GRAND-SLAM](https://software.erhard-lab.de) and unpack it into any folder (e.g. /home/erhard/Programs/GRAND-SLAM_1.0.1)
-
-2. Make sure the `gedi` script is executable:
-   - Always call it with its full path:
-	```bash
-	/home/erhard/Programs/GRAND-SLAM_1.0.1/gedi -e Slam -h
-	```
-   - or put the GRAND-SLAM folder into your [PATH variable](https://en.wikipedia.org/wiki/PATH_(variable)): 
-	```bash
-	export PATH=$PATH:/home/erhard/Programs/GRAND-SLAM_1.0.1
-	gedi -e Slam -h
-	```
-   - The graphical configuration checker tool (as explained [here](Installing-and-configuring-Gedi)) is *not* part of the GRAND-SLAM distribution anymore. The reason is that it requires JavaFX, which is not part of the standard OpenJDK distribution. 
 
 ### Prepare a genome
 
