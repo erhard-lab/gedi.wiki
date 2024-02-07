@@ -1,4 +1,3 @@
-* [Installing and configuring Gedi](Installing-and-configuring-Gedi)
 * [Preparing genomes](Preparing-genomes)
 * [Working with mapped reads](Mapped-reads)
 * Applications
