@@ -3,6 +3,7 @@
 * [Working with mapped reads](Mapped-reads)
 * Applications
    * [PRICE](Price)
+   * [GRAND-SLAM](GRAND-SLAM)
 * Technical stuff
    * [Extended iterators](ExtendedIterators)
    * [Genomic](Genomic)
