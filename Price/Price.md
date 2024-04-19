@@ -60,25 +60,7 @@ PRICE is written in Java and is therefore generally platform independent. We rec
 
 Follow these steps to prepare your system for running PRICE:
 
-1. Download PRICE by choosing the current version from the [releases tab](https://github.com/florianerhard/gedi/releases) and unpack it into any folder (e.g. /home/erhard/Programs/PRICE_1.0.1)
-
-2. Make sure that you have the correct directory structure: You should have a directory containing the `gedi` script, the file `gedi.jar` as well as the subdirectory `lib` containing several `jar` files
-
-3. Make sure the `gedi` script is executable:
-   - Always call it with its full path:
-	```bash
-	/home/erhard/Programs/PRICE_1.0.1/gedi -e Price -h
-	```
-   - or put the PRICE folder into your [PATH variable](https://en.wikipedia.org/wiki/PATH_(variable)): 
-	```bash
-	export PATH=$PATH:/home/erhard/Programs/PRICE_1.0.1
-	gedi -e Price -h
-	```
-   - Use the graphical configuration checker tool: Double-click the gedi.jar file (if double-clicking does not work, do `java -jar gedi.jar` on the command line instead). And use the "Extend PATH variable in .bashrc" option## 
-
-
-#### Caution
-You need JavaFX for that third option, which is not included in openJDK used as default Java distribution in many Linux systems; either install the Oracle Java package, or alternatively install the openjfx package. Also has an option to include the PATH setting in your configuration automatically.
+See [here](https://github.com/erhard-lab/gedi?tab=readme-ov-file#installing-gedi)
 
 
 ### Prepare a genome
