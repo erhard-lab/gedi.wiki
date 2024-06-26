@@ -53,7 +53,7 @@ In *${prefix}.tsv* you will find the main output table, with all gene-wise infor
 |--------|-------------|
 |Gene|The Ensembl gene id|
 |Symbol|The gene symbol|
-| XXX Readcount | The total number of reads mapped to this gene in condition XXX |
+| XXX Readcount | The total number of reads mapped to this gene in condition XXX; these are *not* normalized, and multimapping reads are counted fractionally (i.e. a read with two mapping locations is counted as 0.5 in both) |
 | XXX 0.05 quantile | The lower bound of the posterior distribution for the NTR |
 | XXX Mean | The mean of the posterior distribution for the NTR  |
 | XXX MAP | The mode of the posterior distribution for the NTR (this should usually be used as the NTR) |
