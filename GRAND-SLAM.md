@@ -28,7 +28,7 @@ gedi -e Slam -genomic mus_musculus.90 -prefix test/24h -progress -plot -D -reads
 ```
 **Always** make sure, that the given genome is the same as used to map reads.
 
-Here, read mappings are in CIT format. You can also use a `bam` file or a `bamlist` file instead. For more documentation on how mapped reads can be specified, see [here](Mapped-reads). 
+Here, read mappings are in CIT format. You can also use a `bam` file or a `bamlist` file instead. However, for performance reasons, we strongly recommend [converting to CIT](https://github.com/erhard-lab/gedi/wiki/Mapped-reads#creating-a-cit-file-from-bam-files) first! For more documentation on how mapped reads can be specified, see [here](Mapped-reads). 
 
 **Important**: CIT is generally much more efficient than several bam files. We strongly recommend to convert your bam files to CIT first! This can be done by using the bash script bamlist2cit (`bamlist2cit [-p] xyz.bamlist`) that is included in the GRAND-SLAM distribution.
 
@@ -128,3 +128,6 @@ For GRAND-SLAM you can savely ignore these. The reason for getting these is that
 
 #### Genes are missing in output / no genes in output file
 By default, GRAND-SLAM will only process genes that have biotype protein_coding. Use the parameter `-allGenes` to circumvent that!
+
+#### Too many open files
+If you process an excessive amount of samples, you **need to** convert them to cit first (see [here](https://github.com/erhard-lab/gedi/wiki/Mapped-reads#creating-a-cit-file-from-bam-files))
